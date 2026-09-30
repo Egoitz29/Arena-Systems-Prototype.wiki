@@ -1,5 +1,55 @@
 # GDD - Project Flow
 
-- Flujo base: Menú → Inicio de run → Oleada → Combate → Recompensa → Tienda/Mejora → Nueva oleada → Final.
-- Cada estado tiene una función concreta para controlar el avance de la partida.
-- Las herramientas de debug pueden permitir saltar fases, generar enemigos, añadir recursos o probar armas rápidamente.
+## Flujo base
+
+Menú principal  
+↓  
+Inicio de partida  
+↓  
+Oleada de enemigos  
+↓  
+Combate  
+↓  
+Recompensa  
+↓  
+Tienda o selección de mejora  
+↓  
+Nueva oleada  
+↓  
+Final de run  
+
+---
+
+## Explicación rápida
+
+El jugador empieza una partida, combate durante una oleada, obtiene recursos o experiencia y después puede mejorar su build.
+
+Este ciclo se repite durante varias oleadas hasta llegar al final del vertical slice.
+
+---
+
+## Estados principales
+
+- Main Menu.
+- Run Start.
+- Combat Wave.
+- Reward Selection.
+- Shop.
+- Upgrade Application.
+- Next Wave.
+- Run End.
+
+---
+
+## Flujo de debug
+
+El proyecto también podrá incluir herramientas internas para saltar partes del flujo.
+
+Ejemplos:
+
+- Iniciar oleada.
+- Añadir monedas.
+- Probar arma.
+- Spawnear enemigo.
+- Subir nivel.
+- Limpiar enemigos.
