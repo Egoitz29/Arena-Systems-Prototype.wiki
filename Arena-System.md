@@ -29,7 +29,7 @@ El proyecto se centra en:
 
 - Motor: Unity
 - Lenguaje: C#
-- Cámara: Top-down 2D
+- Cámara: 3.Persona
 - Plataforma principal: PC
 - Plataforma secundaria posible: Android
 - Tipo de proyecto: Vertical slice / prototipo técnico
