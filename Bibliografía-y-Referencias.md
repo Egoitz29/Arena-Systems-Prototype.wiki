@@ -2,7 +2,7 @@
 
 ## Referencias posibles
 
-Esta sección recogerá las fuentes utilizadas para justificar el diseño y desarrollo del proyecto.
+Esta sección recogerá las fuentes utilizadas para justificar el diseño y desarrollo del proyecto
 
 ---
 
