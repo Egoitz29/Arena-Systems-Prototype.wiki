@@ -27,7 +27,7 @@ El usuario debe poder jugar una run básica y entender su progreso durante la pa
 El usuario debe ver claramente:
 
 - Vida actual.
-- Oleada actual.
+- Oleada actual
 - Recursos disponibles.
 - Mejora seleccionada.
 - Armas activas.
