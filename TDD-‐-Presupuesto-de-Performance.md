@@ -1,5 +1,34 @@
 # TDD - Presupuesto de Performance
 
-- El proyecto no requiere gráficos pesados, pero sí puede tener muchos enemigos, proyectiles y efectos en pantalla.
-- Se deberá controlar número de enemigos activos, proyectiles, instanciación de objetos y frecuencia de spawn.
-- Se podrán usar object pooling, límites de enemigos y recursos visuales ligeros para mantener estabilidad.
+## Idea general
+
+El juego no requiere gráficos pesados, pero puede tener muchos enemigos, proyectiles y efectos en pantalla.
+
+---
+
+## Aspectos a controlar
+
+- Número de enemigos activos.
+- Número de proyectiles.
+- Frecuencia de spawn.
+- Efectos visuales.
+- Instanciación de objetos.
+- Uso de UI.
+- Tiempo de carga.
+
+---
+
+## Soluciones posibles
+
+- Object pooling.
+- Límites de enemigos activos.
+- Límites de proyectiles.
+- Recursos visuales ligeros.
+- Escenas simples.
+- Debug para medir situaciones extremas.
+
+---
+
+## Objetivo
+
+Mantener el juego estable y fluido durante las oleadas.
