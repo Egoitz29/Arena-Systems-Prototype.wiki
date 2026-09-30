@@ -1,5 +1,24 @@
 # GDD - Overview
 
-- Juego de acción top-down 2D centrado en sobrevivir a oleadas dentro de una arena.
-- El jugador debe derrotar enemigos, recoger recursos y mejorar su personaje durante la partida.
-- Se busca una experiencia clara, rápida y rejugable, basada en decisiones de build.
+Arena Systems Prototype es un juego de acción tipo arena survival roguelite con cámara en 3.Persona
+
+El jugador debe sobrevivir a oleadas de enemigos mientras obtiene recursos y mejora sus estadísticas, armas y pasivas.
+
+---
+
+## Experiencia base
+
+La experiencia se basa en partidas rápidas donde el jugador:
+
+- Se mueve por una arena.
+- Es atacado por enemigos.
+- Derrota enemigos.
+- Consigue recursos.
+- Elige mejoras.
+- Entra en nuevas oleadas.
+
+---
+
+## Objetivo del diseño
+
+El objetivo es crear una experiencia sencilla de entender, pero con suficiente profundidad técnica gracias a sus sistemas de armas, mejoras, oleadas, tienda y progresion
