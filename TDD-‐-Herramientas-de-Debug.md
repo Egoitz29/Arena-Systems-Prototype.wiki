@@ -1,5 +1,28 @@
 # TDD - Herramientas de Debug
 
-- Panel interno para probar sistemas sin jugar una run completa.
-- Funciones posibles: spawnear enemigos, añadir monedas, subir nivel, probar armas, activar mejoras, limpiar enemigos o iniciar oleada.
-- Estas herramientas ayudan a probar, balancear y detectar errores más rápido durante el desarrollo.
+## Función
+
+Las herramientas de debug permitirán probar sistemas sin jugar una run completa.
+
+---
+
+## Herramientas posibles
+
+- Spawnear enemigo.
+- Limpiar enemigos.
+- Añadir monedas.
+- Añadir experiencia.
+- Subir nivel.
+- Probar arma.
+- Activar mejora.
+- Iniciar oleada.
+- Terminar oleada.
+- Mostrar estadísticas.
+
+---
+
+## Objetivo
+
+Estas herramientas ayudarán a desarrollar y balancear el juego más rápido.
+
+También servirán para detectar errores en enemigos, armas, oleadas, tienda y upgrades.
