@@ -42,5 +42,4 @@ Incluirá pinceladas sobre:
 ---
 
 ## Estado actual
-
 Esta documentación todavía no representa la versión final del proyecto. Es una primera fase de ideación para valorar si la propuesta tiene suficiente interés, viabilidad y complejidad técnica.
